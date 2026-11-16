@@ -5,7 +5,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-#include "zzz2026agl.h"
+#include "zzzNewAGL.h"
 
 
 // This should be kept in sync with macosgl.c in SDL2, as much as possible...

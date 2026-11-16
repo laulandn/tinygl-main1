@@ -9,10 +9,10 @@ LIBNAME=glut
 #AR=powerpc-apple-macos-ar
 RANLIB=ranlib
 
-#CFLAGS= -I../include/GL -Dmacintosh
-CFLAGS= -I/opt/local/include/GL -Dmacintosh
+CFLAGS=-I../include -I../include/GL
 
 OBJS=$(subst .c,.o,$(wildcard *.c))
+
 
 .c.o:
 	$(CC) $(CFLAGS) -c -o $@ $<

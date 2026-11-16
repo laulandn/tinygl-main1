@@ -55,5 +55,4 @@ teapot:	teapot.o
 
 
 clean:
-	rm -rf bounce cube gears mech morph3d spin teapot *.o *.APPL *.bin *.gdb *.dsk *.pef
-
+	rm -rf bounce cube gears mech morph3d spin teapot *.o *.APPL *.bin *.gdb *.dsk *.pef std???.txt

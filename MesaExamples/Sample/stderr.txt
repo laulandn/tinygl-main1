@@ -1,3 +1,0 @@
-fake aglChoosePixelFormat!
-aglCreateContext....
-theOnlyLonelyWindow failed!

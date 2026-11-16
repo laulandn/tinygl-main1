@@ -5,7 +5,7 @@
 #CXX=powerpc-apple-macos-g++
 
 CFLAGS= -I../../include
-LDFLAGS=-L../.. -L/opt/local/lib -lglut -lTinyOpenGLUtility -lTinyOpenGLLibrary -lm
+LDFLAGS=-L../.. -L/opt/local/lib -lTinyOpenGLUtility -lTinyOpenGLLibrary -lglut -lm
 
 OBJS=$(subst .c,.o,$(wildcard *.c)) $(subst .cpp,.o,$(wildcard *.cpp))
 
@@ -13,7 +13,7 @@ OBJS=$(subst .c,.o,$(wildcard *.c)) $(subst .cpp,.o,$(wildcard *.cpp))
 	$(CXX) $(CFLAGS) -c -o $@ $<
 
 .c.o:
-	$(CXX) $(CFLAGS) -c -o $@ $<
+	$(CC) $(CFLAGS) -c -o $@ $<
 
 all: $(OBJS)
 	$(CXX) -o sample $(OBJS) $(LDFLAGS)

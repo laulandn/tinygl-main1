@@ -13,7 +13,7 @@ OBJS=$(subst .c,.o,$(wildcard *.c)) $(subst .cpp,.o,$(wildcard *.cpp))
 	$(CXX) $(CFLAGS) -c -o $@ $<
 
 .c.o:
-	$(CXX) $(CFLAGS) -c -o $@ $<
+	$(CC) $(CFLAGS) -c -o $@ $<
 
 all: $(OBJS)
 	$(CXX) -o rc.code.bin $(OBJS) $(LDFLAGS)

@@ -13,8 +13,8 @@ all:
 	make  -C agl-mini -f Makefile
 	$(AR) rcv libTinyOpenGLLibrary.a source/*.o agl-mini/*.o
 	$(RANLIB) libTinyOpenGLLibrary.a
-	make  -i -C agl-soft -f Makefile
-	make  -i -C GLUT_apple -f Makefile
+#	make  -i -C agl-soft -f Makefile
+#	make  -i -C GLUT_apple -f Makefile
 	make  -C src-glu -f Makefile
 	cp */*.a .
 	$(AR) rcv libTinyOpenGLUtility.a src-glu/*.o

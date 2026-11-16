@@ -5,7 +5,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-#include "zzz2026agl.h"
+#include "zzzNewAGL.h"
 
 
 #ifndef TRUE
@@ -14,9 +14,6 @@
 #ifndef FALSE
 #define FALSE 0
 #endif
-
-
-// This should be kept in sync with Mesa 2.4.1's AGL additions, as much as possible...
 
 
 struct __AGLPixelFormatRec aglThePixelFormat;
@@ -44,12 +41,6 @@ int pixelSizeTheyAskedFor=16;
 int depthSizeTheyAskedFor=16;
 int stencilSizeTheyAskedFor=16;  /* Is this sane? */
 int swapIntervalTheyAskedFor=16;  /* Is this sane? */
-
-
-GLenum aglGetError()
-{
-  return aglTheError;
-}
 
 
 struct __AGLPixelFormatRec *aglChoosePixelFormat(const AGLDevice *gdevs, GLint ndev, const GLint *v)
@@ -86,22 +77,3 @@ GLboolean aglSetCurrentContext(AGLContext ctx)
   // We ignore...we only support a single static context...
   return TRUE;
 }
-
-
-GLboolean aglDestroyContext(AGLContext ctx)
-{
-#ifdef SDL_MACOSCLASSIC_TINYGL
-  ostgl_delete_context((ostgl_context_t *)ctx);
-#else
-  // TODO: Destroy mesa os context here
-#endif
-  return TRUE;
-}
-
-
-AGLContext aglGetCurrentContext(void)
-{
-  // We ignore...we only support a single static context...
-  return NULL;
-}
-

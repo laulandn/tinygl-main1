@@ -5,7 +5,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-#include "zzz2026agl.h"
+#include "zzzNewAGL.h"
 
 
 #ifndef TRUE
@@ -20,49 +20,6 @@ extern int pixelSizeTheyAskedFor;
 extern int depthSizeTheyAskedFor;
 extern int stencilSizeTheyAskedFor;
 extern int swapIntervalTheyAskedFor;
-
-
-/*
-// TODO: This should be moved to and used from single static pixel format instance
-GLboolean aglDescribePixelFormat(struct __AGLPixelFormatRec *fmt,GLint what,GLint *value)
-{
-  switch(what) {
-    case AGL_RGBA:
-      *value=1;
-      return TRUE;
-      break;
-    case AGL_ACCELERATED:
-      *value=TRUE;
-      return TRUE;
-      break;
-    case AGL_RENDERER_ID:
-      *value=1;
-      return TRUE;
-      break;
-    case AGL_DEPTH_SIZE:
-      *value=20;
-      return TRUE;
-      break;
-    case AGL_STENCIL_SIZE:
-      *value=20;
-      return TRUE;
-      break;
-    case AGL_DOUBLEBUFFER:
-      *value=TRUE;
-      return TRUE;
-      break;
-    case AGL_PIXEL_SIZE:
-      *value=aglTheRenderDepth;
-      return TRUE;
-      break;
-    default:
-      fprintf(stderr,"aglDescribePixelFormat...what=%d implemented\n",what); fflush(stderr);
-      return FALSE;
-      break;
-  }
-  return FALSE;
-}
-*/
 
 
 GLboolean aglDescribePixelFormat(AGLPixelFormat pix, GLint attrib,
